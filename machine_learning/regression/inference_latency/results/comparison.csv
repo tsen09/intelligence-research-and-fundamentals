@@ -1,0 +1,4 @@
+scenario,slope,intercept_ms,prediction_at_60_ms
+baseline,1.0,50.0,110.0
+mid_load,1.0,60.0,120.0
+high_load,2.0,30.0,150.0
